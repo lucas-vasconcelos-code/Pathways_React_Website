@@ -1,8 +1,7 @@
-import logo from "./logo.svg";
 import "./App.css";
 import NavBar from "./components/NavBar";
 import Card from "./components/Card";
-import React, { useEffect } from "react";
+import React from "react";
 
 function App() {
   // State variables

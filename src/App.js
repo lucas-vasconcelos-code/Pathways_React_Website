@@ -127,7 +127,7 @@ function App() {
       */}
 
       {/* 
-        TODO: Sobre Você / História da Marca
+        Sobre Você / História da Marca
           Esquerda: Foto sua (profissional e amigável)
           Direita: História da Pathways English Tutoring, missão e filosofia de ensino
           Opcional: Linha do tempo com sua experiência
@@ -135,10 +135,7 @@ function App() {
       <div id="about-wrapper">
         <h2>Sobre Nós</h2>
         <div className="history-container">
-          <img
-            src="https://live.staticflickr.com/4863/46138308474_f2bc5b8425_b.jpg"
-            alt="Our CEO"
-          />
+          <img src="/Vasconcelos-01.jpg" alt="Our CEO" />
           <p>
             A Pathways English Tutoring nasceu com a missão de ajudar
             brasileiros a aprender inglês de forma prática, eficaz e
@@ -162,7 +159,7 @@ function App() {
             Campo de e-mail + botão "Quero o Guia"
       */}
 
-      <div className="lead-magnet-wrapper">
+      {/* <div className="lead-magnet-wrapper">
         <Card
           title="Ainda não está pronto? Baixe nosso Guia Gratuito de Aprendizado de Inglês"
           list={[
@@ -173,18 +170,30 @@ function App() {
         />
         <form>
           <label for="email">Email: </label>
-          <input type="text" name="email" id="email" />
-          <input type="submit" className="btn">
+          <input type="text" name="email" id="email"></input>
+          <button type="submit" className="btn">
             Quero o Guia
-          </input>
+          </button>
         </form>
-      </div>
+      </div> */}
       {/* 
-        TODO: Chamada Final para Ação (CTA)
+        Chamada Final para Ação (CTA)
           Título grande e centralizado -> "Dê o Primeiro Passo para a Fluência em Inglês"
           Botão CTA: "Agendar Aula Gratuita"
           Texto de apoio pequeno: "Sem pagamento. Sessão de 30 minutos."
       */}
+
+      <div className="last-cta">
+        <h1>Dê o Primeiro Passo para a Fluência em Inglês</h1>
+        <a
+          className="btn"
+          href="https://calendly.com/manoellucasv/pathways-tutoring-first-class"
+          target="_blank"
+        >
+          Agendar Aula Gratuita
+        </a>
+        <p>Sem Pagamento. Sem Pressão. Apenas Progresso.</p>
+      </div>
 
       {/* 
        TODO: Footer

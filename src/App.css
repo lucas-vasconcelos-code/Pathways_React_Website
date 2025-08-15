@@ -344,3 +344,52 @@ h5 {
   margin-top: 0px;
   margin-bottom: 70px;
 }
+
+.lead-magnet-wrapper {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+}
+
+.lead-magnet-wrapper .card-wrapper {
+  display: flex;
+  flex-grow: 1;
+  width:  50%;
+  text-align: left;
+  font-size: x-large;
+}
+
+form {
+  display: flex;
+  flex-direction: row;
+  font-size: xx-large;
+  flex-grow: 1;
+  justify-content: space-around;
+  align-items: center;
+}
+form .btn {
+  height: fit-content;
+  font-size: small;
+}
+
+form input {
+  height: fit-content;
+  font-size: xx-large;
+}
+
+.last-cta {
+  background-image: linear-gradient(to bottom right, var(--primary-background-color), indigo);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.last-cta p {
+  font-size: xx-large;
+}
+
+.last-cta .btn {
+  font-size: xx-large;
+}

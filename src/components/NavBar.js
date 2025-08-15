@@ -8,9 +8,9 @@ const NavBar = () => {
       </div>
       <nav className="navbar">
         <a href="#hero-wrapper">Início</a>
-        <a href="#services-wrapper">Services</a>
-        <a href="#about-wrapper">About</a>
-        <a href="#contact-wrapper">Contact</a>
+        <a href="#services-wrapper">Serviços</a>
+        <a href="#about-wrapper">Sobre Nós</a>
+        <a id="contact-info">WhatsApp: 978-648-8772</a>
       </nav>
     </div>
   );

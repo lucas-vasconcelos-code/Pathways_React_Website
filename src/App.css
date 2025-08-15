@@ -181,8 +181,9 @@ h5 {
 
 .navbar {
   display: flex;
-  justify-content: space-between;
-  width: 30%;
+  justify-content: space-around;
+  width: 40%;
+  padding: 10px;
 }
 
 .navbar a {
@@ -191,6 +192,11 @@ h5 {
   font-size: x-large;
   display: flex;
   flex-grow: 1;
+}
+
+#contact-info {
+  opacity: .8;
+  font-size: large;
 }
 
 /* Key Benefits Section Styles */

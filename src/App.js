@@ -188,6 +188,7 @@ function App() {
           className="btn"
           href="https://calendly.com/manoellucasv/pathways-tutoring-first-class"
           target="_blank"
+          rel="noreferrer"
         >
           Agendar Aula Gratuita
         </a>
